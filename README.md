@@ -43,9 +43,14 @@ lab to study malware behavior, evasion techniques, and detection strategies.
 
 ## stack
 
+- soc & incident response: siem/edr monitoring and tuning, alert handling, triage, escalation, investigation and root cause analysis (phishing, malware, breach, vulnerabilities)
+- offensive security & red teaming: adversary simulation, ctf (reverse engineering, web, cryptography, network exploitation), pentest support, pwntools
+- reverse engineering & exploit development: ghidra, gdb, cutter, capstone, rop, poc and zero-day exploit development
+- application security: nessus, nmap, web app pentesting (sqli, xss, csrf, ssti)
 - siem/soar: ibm qradar, fortisiem, microsoft sentinel, fortisoar
 - edr/xdr: sentinelone, cynet, sophos
-- re/pwn: ghidra, gdb, cutter, capstone, python, pwntools
+- programming: python, c++, java
+- governance: gdpr/nis2 awareness, technical reporting, cross-team collaboration
 
 ## contact
 
