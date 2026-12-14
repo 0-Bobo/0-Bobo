@@ -61,5 +61,6 @@ lab to study malware behavior, evasion techniques, and detection strategies.
 
 [LinkedIn](https://www.linkedin.com/in/0xbobo/)
 
-Open to junior SOC, pentest, or blue team roles in Lombardy, remote, or
-willing to travel. Hiring? Say hi. Not hiring? Send a CTF.
+Open to junior SOC, pentest, blue team, or vulnerability research and exploit
+development roles in Lombardy, remote, or willing to travel. Hiring? Say hi.
+Not hiring? Send a CTF.
