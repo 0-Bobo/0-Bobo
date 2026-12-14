@@ -27,9 +27,9 @@ attribution, and an autopwn layer that turns live analysis into ready-to-run
 pwntools scripts. 4,000+ tests, a 100% coverage gate in CI.
 
 **Vulnerability research & exploit development**
-where the reverse engineering leads: crash triage, root-cause analysis, ROP
-chain construction, and PoC → zero-day development from reverse-engineered
-bugs. Working exploits become pwntools scripts — the path Triage automates.
+CTF pwn and lab targets, from crash to working exploit: triage in GDB, ROP
+from scanned gadgets, the final script in pwntools. Triage automates the
+analysis-to-script half.
 
 **SwissArmyRename**
 An evidence-backed function renamer for Ghidra, because a rename without
