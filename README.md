@@ -1,60 +1,60 @@
-# hi, i'm bobo
+# Hi, I'm Bobo
 
-ayoub moutaouakil, but everyone calls me bobo. soc analyst at project
-informatica in bergamo, italy, where i triage alerts, chase incidents, and
-quietly apply attacker logic to detection rules. cyber defence graduate from
-its angelo rizzoli.
+Ayoub Moutaouakil, but everyone calls me Bobo. SOC analyst at Project
+Informatica in Bergamo, Italy, where I triage alerts, chase incidents, and
+quietly apply attacker logic to detection rules. Cyber Defence graduate from
+ITS Angelo Rizzoli.
 
-the honest version: i do defense for a living and offense for fun, and i try
-to make the second one useful to the first one. it works surprisingly well.
+The honest version: I do defense for a living and offense for fun, and I try
+to make the second one useful to the first one. It works.
 
-## ctf and competitions
+## CTF and competitions
 
-- **cyberchallenge.it 2025**: represented università degli studi di
-  milano-bicocca in the national finals against 40 university and its teams
-  across italy
-- **its cyber game 2026**: ctf, mainly reverse engineering, plus web, crypto,
+- **CyberChallenge.IT 2025**: represented Università degli Studi di
+  Milano-Bicocca in the national finals against 40 university and ITS teams
+  across Italy
+- **ITS Cyber Game 2026**: CTF, mainly reverse engineering, plus web, crypto,
   and network exploitation
-- **smd cyber challenge 2026**: national competition organized by the italian
-  defence general staff and the cybersecurity national lab
+- **SMD Cyber Challenge 2026**: national competition organized by the Italian
+  Defence General Staff and the Cybersecurity National Lab
 
-## projects
+## Projects
 
-**triage**
-my main obsession: a local binary-analysis workbench for ctf re and pwn. full
-disassembler, cfg viewer, rop gadget scanner, capa with mitre att&ck
+**Triage**
+My main obsession: a local binary-analysis workbench for CTF RE and pwn. Full
+disassembler, CFG viewer, ROP gadget scanner, CAPA with MITRE ATT&CK
 attribution, and an autopwn layer that turns live analysis into ready-to-run
-pwntools scripts. 3,200+ tests, a 100% coverage gate in ci.
+pwntools scripts. 4,000+ tests, a 100% coverage gate in CI.
 
-**swissarmyrename**
-an evidence-backed function renamer for ghidra, because a rename without
-evidence is just a guess. ten deterministic detectors, every applied rename
-cites machine-checkable evidence, one file valid on both jython 2.7 and
-cpython 3, zero pip dependencies.
+**SwissArmyRename**
+An evidence-backed function renamer for Ghidra, because a rename without
+evidence is a guess. Ten deterministic detectors, every applied rename cites
+machine-checkable evidence, one file valid on both Jython 2.7 and CPython 3,
+zero pip dependencies.
 
 **no-slop**
-opencode skills that keep agent-written code and ui from turning into slop.
-every correction becomes a check; prose is the last resort. built on lauren
-tan's all-code-is-slop method.
+Four skills that keep agent-written code and UI from turning into slop.
+Every correction becomes a check; prose is the last resort. Built on Lauren
+Tan's all-code-is-slop method.
 
-**red teaming coursework**
-an educational ransomware and a windows post-exploitation payload, built in a
+**Red teaming coursework**
+An educational ransomware and a Windows post-exploitation payload, built in a
 lab to study malware behavior, evasion techniques, and detection strategies.
 
-## stack
+## Stack
 
-- soc & incident response: siem/edr monitoring and tuning, alert handling, triage, escalation, investigation and root cause analysis (phishing, malware, breach, vulnerabilities)
-- offensive security & red teaming: adversary simulation, ctf (reverse engineering, web, cryptography, network exploitation), pentest support, pwntools
-- reverse engineering & exploit development: ghidra, gdb, cutter, capstone, rop, poc and zero-day exploit development
-- application security: nessus, nmap, web app pentesting (sqli, xss, csrf, ssti)
-- siem/soar: ibm qradar, fortisiem, microsoft sentinel, fortisoar
-- edr/xdr: sentinelone, cynet, sophos
-- programming: python, c++, java
-- governance: gdpr/nis2 awareness, technical reporting, cross-team collaboration
+- SOC & incident response: SIEM/EDR monitoring and tuning, alert handling, triage, escalation, investigation and root cause analysis (phishing, malware, breach, vulnerabilities)
+- Offensive security & red teaming: adversary simulation, CTF (reverse engineering, web, cryptography, network exploitation), pentest support, pwntools
+- Reverse engineering & exploit development: Ghidra, GDB, Cutter, Capstone, ROP, PoC and zero-day exploit development
+- Application security: Nessus, Nmap, web app pentesting (SQLi, XSS, CSRF, SSTI)
+- SIEM/SOAR: IBM QRadar, FortiSIEM, Microsoft Sentinel, FortiSOAR
+- EDR/XDR: SentinelOne, Cynet, Sophos
+- Programming: Python, C++, Java
+- Governance: GDPR/NIS2 awareness, technical reporting, cross-team collaboration
 
-## contact
+## Contact
 
-[linkedin](https://www.linkedin.com/in/0xbobo/)
+[LinkedIn](https://www.linkedin.com/in/0xbobo/)
 
-open to junior soc, pentest, or blue team roles in lombardy, remote, or
-willing to travel. hiring? say hi. not hiring? send a ctf.
+Open to junior SOC, pentest, or blue team roles in Lombardy, remote, or
+willing to travel. Hiring? Say hi. Not hiring? Send a CTF.
