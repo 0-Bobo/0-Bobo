@@ -26,6 +26,11 @@ disassembler, CFG viewer, ROP gadget scanner, CAPA with MITRE ATT&CK
 attribution, and an autopwn layer that turns live analysis into ready-to-run
 pwntools scripts. 4,000+ tests, a 100% coverage gate in CI.
 
+**Vulnerability research & exploit development**
+where the reverse engineering leads: crash triage, root-cause analysis, ROP
+chain construction, and PoC → zero-day development from reverse-engineered
+bugs. Working exploits become pwntools scripts — the path Triage automates.
+
 **SwissArmyRename**
 An evidence-backed function renamer for Ghidra, because a rename without
 evidence is a guess. Ten deterministic detectors, every applied rename cites
@@ -45,7 +50,7 @@ lab to study malware behavior, evasion techniques, and detection strategies.
 
 - SOC & incident response: SIEM/EDR monitoring and tuning, alert handling, triage, escalation, investigation and root cause analysis (phishing, malware, breach, vulnerabilities)
 - Offensive security & red teaming: adversary simulation, CTF (reverse engineering, web, cryptography, network exploitation), pentest support, pwntools
-- Reverse engineering & exploit development: Ghidra, GDB, Cutter, Capstone, ROP, PoC and zero-day exploit development
+- Reverse engineering, vulnerability research & exploit development: Ghidra, GDB, Cutter, Capstone, ROP, crash triage, PoC and zero-day exploit development
 - Application security: Nessus, Nmap, web app pentesting (SQLi, XSS, CSRF, SSTI)
 - SIEM/SOAR: IBM QRadar, FortiSIEM, Microsoft Sentinel, FortiSOAR
 - EDR/XDR: SentinelOne, Cynet, Sophos
