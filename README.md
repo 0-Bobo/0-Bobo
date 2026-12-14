@@ -24,7 +24,7 @@ to make the second one useful to the first one. it works surprisingly well.
 my main obsession: a local binary-analysis workbench for ctf re and pwn. full
 disassembler, cfg viewer, rop gadget scanner, capa with mitre att&ck
 attribution, and an autopwn layer that turns live analysis into ready-to-run
-pwntools scripts. 377 tests, 100% coverage on the shipped surface.
+pwntools scripts. 3,200+ tests, a 100% coverage gate in ci.
 
 **swissarmyrename**
 an evidence-backed function renamer for ghidra, because a rename without
