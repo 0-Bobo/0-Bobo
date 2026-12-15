@@ -24,7 +24,7 @@ to make the second one useful to the first one. It works.
 My main obsession: a local binary-analysis workbench for CTF RE and pwn. Full
 disassembler, CFG viewer, ROP gadget scanner, CAPA with MITRE ATT&CK
 attribution, and an autopwn layer that turns live analysis into ready-to-run
-pwntools scripts. Linux-only. 4,049 tests, a 100% coverage gate in CI.
+pwntools scripts. Linux-only. 4,217 tests, a 100% coverage gate in CI.
 
 **Vulnerability research & exploit development**
 CTF pwn and lab targets, from crash to working exploit: triage in GDB, ROP
